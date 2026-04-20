@@ -1,0 +1,29 @@
+# Build output
+build/
+.gradle/
+out/
+
+# Test artifacts
+**/test-results/
+**/jacoco/
+
+# IDE
+.idea/
+*.iml
+
+# Secrets
+.env
+.env.local
+*.env
+*.pem
+*.key
+*.p12
+*.jks
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db

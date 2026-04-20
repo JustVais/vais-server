@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: jdbc:tc:postgresql:16:///vais_test
+    driver-class-name: org.testcontainers.jdbc.ContainerDatabaseDriver
+  jpa:
+    show-sql: true
+  flyway:
+    enabled: true
+
+security:
+  jwt:
+    secret: test-secret-key-at-least-256-bits-long-for-hmac
+    expiration-ms: 3600000
